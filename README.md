@@ -16,3 +16,11 @@ An asynchronous FIFO with separate read and write clocks, designed in Verilog an
 
     iverilog -o fifo_sim async_fifo.v fifo_mem.v wptr_full.v rptr_empty.v sync_2ff.v async_fifo_tb.v
     vvp fifo_sim
+
+## Simulation waveform
+
+![FIFO waveform](images/fifo_waveform.png)
+
+## Layout
+
+![FIFO layout](images/fifo_layout.png)
